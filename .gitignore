@@ -1,0 +1,17 @@
+# R session artefacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+
+# Backup folders created by the script
+_backups/
+
+# Data files (avoid accidentally committing sensitive data)
+*.csv
+*.xlsx
+*.xls
+
+# macOS
+.DS_Store
